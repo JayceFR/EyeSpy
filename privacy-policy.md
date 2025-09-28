@@ -68,4 +68,4 @@ However, since data is sent via email, its security also depends on your email p
 ## 7. Contact Us  
 
 If you have any questions or concerns about this policy, please contact us at:  
-📧 your-email@example.com  
+📧 eyespy.app.helpdesk@gmail.com
